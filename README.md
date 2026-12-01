@@ -6,7 +6,13 @@
 2. 使用 `X-API-Key` 请求头鉴权。遇到 401 时检查 Key 和代理转发。
 3. 结合 HTTP 状态和 `succ` 定位解析问题。解析成功后，再单独检查视频或图片请求。
 
-[项目首页](https://github.com/luzacao88-sudo/video_analysis) · [API 文档](https://video.zacao.top/docs)
+## 官网与接口
+
+- 在线体验 [https://video.zacao.top](https://video.zacao.top)
+- API 文档 [https://video.zacao.top/docs](https://video.zacao.top/docs)
+- 购买或续费 API Key [https://video.zacao.top/buy](https://video.zacao.top/buy)
+- 解析接口 `POST https://video.zacao.top/api/parse`
+- 项目仓库 [Video Analysis](https://github.com/luzacao88-sudo/video_analysis)
 
 <!-- daily-article:start -->
 ## 最新文章
