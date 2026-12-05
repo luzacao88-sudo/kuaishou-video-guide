@@ -17,6 +17,6 @@
 <!-- daily-article:start -->
 ## 最新文章
 
-- [2026-12-02 · 抖音快手去水印 API 怎么选：自己下、群里工具、video.zacao.top 三列对比](articles/2026-12-02.md)
+- [2026-12-03 · 视频号链接解析失败？先分清 HTTP 错误、设备网络错误和解析失败](articles/2026-12-03.md)
 - [历史文章](articles/)
 <!-- daily-article:end -->
